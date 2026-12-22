@@ -1,0 +1,29 @@
+# Secrets: credentials come from `docker run --env-file .env` / `-e`, never from the image
+.env
+.env.*
+!.env.example
+
+# Version control, editors, virtual environments
+.git
+.gitignore
+.idea
+.vscode
+.venv/
+venv/
+env/
+
+# Python caches and test artefacts
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+.pytest_cache/
+**/.pytest_cache/
+
+# Runtime outputs: results and logs are written by the container, not copied into it
+data_outputs/*
+**/data_outputs/*
+!**/data_outputs/.gitkeep
+*.log
+**/*.log
+~$*

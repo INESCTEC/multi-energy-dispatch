@@ -1,0 +1,11 @@
+project/data_outputs/*
+!project/data_outputs/.gitkeep
+.env
+.venv
+env
+venv
+project/logs.log
+logs.log
+.idea/
+__pycache__/
+~$*
